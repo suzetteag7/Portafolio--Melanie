@@ -1,0 +1,496 @@
+.body {
+    background-color: rgb(220, 216, 194);
+}
+
+.menu_color {
+    background-color: rgb(44, 33, 25);
+}
+
+.nav {
+    display: flex;
+    gap: 28px;
+}
+
+.nav a {
+    text-decoration: none;
+    color: white;
+    font-weight: 600;
+}
+
+.btn-reserva {
+    display: inline-block;
+    background: rgb(44, 33, 25);
+    color: #fff;
+    text-decoration: none;
+    padding: 10px 28px;
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+.color_blanco { color: white; }
+.color_beige { color: rgb(220, 216, 194); }
+.color_cafe { color: rgb(44, 33, 25); }
+.color_carton { color: rgb(146, 135, 113); }
+
+.fondo_beige { background-color: rgb(146, 135, 113); }
+.espacio { padding-top: 50px; padding-bottom: 50px; }
+
+.cuadro {
+    background-color: rgb(146, 135, 113);
+    width: 100%;
+    padding: 40px;
+    border-radius: 20px;
+    margin-bottom: 80px;
+    text-align: center;
+}
+
+/* CELULAR PEGADO AL BORDE */
+.celular-fijo {
+    position: absolute;
+    bottom: 0;
+    right: 5%;
+    width: 280px;
+    max-width: 30vw;
+    border-radius: 15px;
+    z-index: 10;
+}
+
+.valores {
+    background-color: #f5f2ea;
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.valores-titulo {
+    font-size: 3rem;
+    margin-bottom: 50px;
+    color: #3a2d28;
+    font-family: 'MiFuente', serif;
+}
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.valor-card {
+    background: #fff8f0;
+    padding: 25px 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.valor-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+.valor-card h3 {
+    font-family: 'MiFuente', serif;
+    font-size: 1.8rem;
+    color: #3a2d28;
+    margin: 15px 0 10px;
+}
+
+.valor-card p {
+    font-family: Arial, sans-serif;
+    color: #5c4b3c;
+    font-size: 1rem;
+}
+
+.icono-valor {
+    font-size: 3rem;
+    color: rgb(44, 33, 25);
+    margin-bottom: 10px;
+}
+
+.habilidades {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.habilidades-titulo {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    color: #3a2d28;
+    font-family: 'MiFuente', serif;
+}
+
+.habilidades-intro {
+    font-family: Arial, sans-serif;
+    font-size: 1.1rem;
+    color: #5c4b3c;
+    margin-bottom: 50px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.habilidades-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.habilidad-card {
+    background: rgb(146, 135, 113);
+    padding: 25px 20px;
+    border-radius: 15px;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+.habilidad-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+.habilidad-card h3 {
+    font-family: 'MiFuente', serif;
+    color: #3a2d28;
+    margin: 15px 0 10px;
+}
+
+.habilidad-card p {
+    font-family: Arial, sans-serif;
+    color: #5c4b3c;
+    font-size: 1rem;
+}
+
+.icono-habilidad {
+    font-size: 3rem;
+    color: #3a2d28;
+    margin-bottom: 15px;
+}
+
+.fondo_imagen {
+    background-image: url('../img/Melanie.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 800px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay-textos {
+    text-align: center;
+    color: rgb(220, 216, 194);
+    padding: 20px;
+}
+
+.titulo {
+    font-family: 'MiFuente', serif;
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.subtitulo {
+    font-family: 'MiFuente', serif;
+    font-size: 2rem;
+    margin-bottom: 15px;
+}
+
+.descripcion {
+    font-family: Arial, sans-serif;
+    font-size: 1.2rem;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.back_image {
+    background-image: url('../img/foto.png'); 
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 600px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    position: relative;
+    padding-bottom: 60px;
+    text-align: center;
+}
+
+.back_image .container {
+    max-width: 800px;
+}
+
+.back_image .titulo {
+    font-family: 'MiFuente', serif;
+    font-size: 3rem;
+    margin-bottom: 15px;
+    color: rgb(220, 216, 194);
+}
+
+.back_image p {
+    font-family: Arial, sans-serif;
+    font-size: 1.2rem;
+    color: rgb(220, 216, 194);
+    margin-bottom: 25px;
+}
+
+.back_image .btn-reserva {
+    display:inline-block;
+    background: rgb(44, 33, 25);
+    color:#fff;
+    text-decoration:none;
+    padding:10px 28px;
+    border-radius:50px;
+    font-weight:600;
+}
+
+@font-face {
+    font-family: 'MiFuente';
+    src: url('../fonts/MiFuente.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+
+.animacion-fotografia {
+  background-color: #f5f2ea;
+  padding: 80px 10%;
+}
+
+.card-animacion {
+  background-color: rgba(44,33,25,0.85);
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.card-fotografia {
+  background-color: rgba(220,216,194,0.9);
+  padding: 30px;
+  border-radius: 20px;
+}
+
+.card-animacion h3,
+.card-fotografia h3 {
+  font-family: 'MiFuente', serif;
+  font-size: 3rem;
+}
+
+.card-animacion p,
+.card-fotografia p {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+}
+
+.card-animacion img,
+.card-fotografia img {
+  display: block;
+  margin: 0 auto;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+
+
+.content-creator {
+  background-color: #f5f2ea;
+  color: #3a2d28;
+  padding: 80px 10%;
+}
+
+.content-creator .proyecto-card h3 {
+  font-family: 'MiFuente', serif;
+  font-size: 3rem;
+}
+
+.content-creator .proyecto-card p {
+  font-family: Arial, sans-serif;
+  font-size: 1rem;
+  color: #3a2d28;
+}
+
+.content-creator .proyecto-img {
+  display: block;
+  margin: 0 auto;
+  border-radius: 15px;
+  margin-top: 15px;
+}
+
+
+.proyecto-card {
+  background-color: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.proyecto-img {
+  width: 100%;
+  display: block;
+  border-radius: 10px;
+  margin-top: 15px;
+}
+
+
+.servicio {
+  padding: 20px;
+  border-radius: 15px;
+}
+
+.color_beige { color: #f5f2ea; }
+.color_cafe { color: #3a2d28; }
+.color_blanco { color: #fff; }
+
+
+
+.servicio {
+  background-color: rgba(44, 33, 25, 0.9);
+  border-radius: 20px;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  height: 100%; 
+  min-height: 350px; 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.servicio:hover {
+  transform: translateY(-8px);
+  box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.3);
+}
+
+.icono-servicio {
+  font-size: 4rem; 
+  color: #fff;   
+  margin-bottom: 15px;
+}
+
+
+.proyecto-card {
+  background: #fff;
+  border-radius: 15px;
+  padding: 25px;
+  height: 100%;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.proyecto-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.proyecto-img {
+  width: 100%;
+  border-radius: 15px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+
+.proyectos .proyecto-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  text-align: center;
+  height: 100%;
+}
+
+.proyectos video,
+.proyectos img {
+  max-width: 100%;
+  border-radius: 15px;
+  margin-bottom: 15px;
+}
+
+
+.card-animacion,
+.card-fotografia {
+  border-radius: 20px;
+  padding: 40px;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-animacion {
+  background-color: rgba(44, 33, 25, 0.85);
+}
+
+.card-fotografia {
+  background-color: rgba(220, 216, 194, 0.9);
+}
+
+.card-animacion:hover,
+.card-fotografia:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.25);
+}
+
+
+.content-creator .proyecto-card {
+  min-height: 280px;
+}
+
+
+.btn-reserva {
+  background-color: #8b6f47;
+  color: #fff;
+  padding: 10px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.btn-reserva:hover {
+  background-color: #6c5433;
+  color: #fff;
+}
+
+
+.fondo_proyectos {
+  position: relative;
+  background-image: url("../img/fondo.png"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 70vh; 
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 60px 10%;
+}
+
+.fondo_proyectos::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4); 
+  z-index: 1;
+}
+
+.fondo_proyectos .overlay-textos {
+  position: relative;
+  z-index: 2;
+  text-align: left;
+}
+
+.fondo_proyectos h1 {
+  font-size: 3.5rem;
+  margin-bottom: 15px;
+}
+
+.fondo_proyectos p {
+  font-size: 1.2rem;
+  max-width: 600px;
+}
+
+.padding{
+  padding-top: 200px;
+  padding-bottom: 200px;
+}

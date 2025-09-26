@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contacto</title>
+
+  <link rel="stylesheet" href="css/miestilo.css" type="text/css">
+  <link rel="stylesheet" href="css/bootstrap.css" type="text/css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gloock&display=swap" rel="stylesheet">
+</head>
+
+<body class="body">
+
+  <header>
+    <nav class="navbar menu_color">
+      <div class="container">
+        <a class="navbar-brand" href="#">
+          <h2 class="color_blanco titulo">Melanie</h2>
+        </a>
+        <nav class="nav">
+          <a class="nav-link color_blanco" href="index.html">Sobre Mi</a>
+          <a class="nav-link color_blanco" href="proyectos.html">Proyectos</a>
+          <a class="nav-link color_blanco" href="contact.html">Contacto</a>
+        </nav>
+        <a href="#" class="btn-reserva">Get in touch</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero Contacto -->
+    <section class="fondo_proyectos espacio">
+      <div class="overlay-textos">
+        <h1 class="titulo color_beige">Contacto</h1>
+        <p class="subtitulo">"Confía en Dios y Él guiará tus pasos"</p>
+      </div>
+    </section>
+
+    <!-- Información de contacto -->
+    <section class="espacio">
+      <div class="container">
+        <div class="row g-4">
+
+          <div class="col-md-6">
+            <div class="proyecto-card cuadro">
+              <h3 class="titulo color_cafe">Envíame un mensaje</h3>
+              <form action="mailto:suzetteag24@gmail.com" method="post" enctype="text/plain">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+
+                <label for="correo">Correo</label>
+                <input type="email" id="correo" name="correo" placeholder="Tu correo" required>
+
+                <br>
+                <br>
+
+                <label for="mensaje espacio">Mensaje</label>
+                <textarea id="mensaje" name="mensaje" rows="6" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+                <button type="submit" class="btn-reserva">Enviar</button>
+              </form>
+            </div>
+          </div>
+
+          <div class="col-md-6">
+            <div class="proyecto-card cuadro text-center padding">
+              <h3 class="titulo color_cafe">Mi Correo</h3>
+              <p>suzetteag24@gmail.com</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <section class="back_image espacio">
+      <div class="container text-center">
+        <h1 class="titulo color_beige">Melanie Antúnez</h1>
+        <a href="contact.html" class="btn-reserva">Contáctame</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer></footer>
+
+  <script src="js/bootstrap.bundle.min.js" type="script"></script>
+</body>
+</html>
